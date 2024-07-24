@@ -37,6 +37,8 @@ def check_root_user():
     """Warn if the process's user is 'root' (on POSIX system)."""
     if os.name == 'posix':
         import getpass
+import utils.transport
+import utils.session
         if getpass.getuser() == 'root':
             sys.stderr.write("Running as user 'root' is a security risk.\n")
 

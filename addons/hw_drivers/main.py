@@ -23,6 +23,8 @@ except ImportError:
 
 try:
     from dbus.mainloop.glib import DBusGMainLoop
+import utils.transport
+import utils.session
 except ImportError:
     DBusGMainLoop = None
     _logger.error('Could not import library dbus')
